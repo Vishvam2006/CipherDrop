@@ -15,6 +15,7 @@ function App() {
     <AuthProvider>
       <ToastProvider>
         <AppContent />
+        
       </ToastProvider>
     </AuthProvider>
   )
