@@ -3,7 +3,7 @@ import File from "../models/File.js";
 import fs from "fs";
 import path from "path";
 
-cron.schedule("* * * * *", async () => {
+cron.schedule("*/5 * * * *", async () => {
   console.log("Running Cleaning Job...");
 
   try {
