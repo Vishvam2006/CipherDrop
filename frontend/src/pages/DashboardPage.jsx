@@ -3,7 +3,6 @@ import { UploadCloud, Files, Users, HardDrive, Activity } from 'lucide-react'
 import { FriendsPanel }       from '../components/dashboard/FriendsPanel.jsx'
 import { IncomingFilesPanel } from '../components/dashboard/IncomingFilesPanel.jsx'
 import { UploadDropzone }     from '../components/dashboard/UploadDropzone.jsx'
-import { ShareLinkPanel }     from '../components/dashboard/ShareLinkPanel.jsx'
 import { FilesTable }         from '../components/dashboard/FilesTable.jsx'
 import { Navbar }             from '../components/ui/Navbar.jsx'
 import { useAuth }            from '../hooks/useAuth.js'
@@ -296,9 +295,6 @@ export function DashboardPage() {
 
               {/* Sidebar */}
               <div className="flex flex-col gap-5">
-                <div className="bg-white border border-gray-200 rounded-2xl p-6 shadow-sm">
-                  <ShareLinkPanel entry={displayEntry} now={now} onCopyLink={handleCopyLink} onOpenLink={(l) => window.open(l, '_blank', 'noopener,noreferrer')} />
-                </div>
                 <div className="bg-white border border-gray-200 rounded-2xl p-6 shadow-sm">
                   <IncomingFilesPanel transfers={incoming} onCopyLink={handleCopyLink} onDownload={handleDownload} />
                 </div>
